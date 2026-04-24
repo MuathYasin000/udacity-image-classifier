@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model checkpoints (large files – do not commit)
+*.h5
+*.hdf5
+saved_model/
+
+# Dataset (do not include in submission)
+data/
+datasets/
+tensorflow_datasets/
+
+# Output images (generated at runtime)
+training_history.png
+sanity_check.png
+prediction_result.png
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
